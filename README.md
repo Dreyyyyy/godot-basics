@@ -1,2 +1,2 @@
-# godot-basics
+# Godot Basics
 Some basic implementations from Godot documentation.
